@@ -1,0 +1,225 @@
+src/screens/admin/AdminDashboardScreen.tsx(44,82): error TS2339: Property 'admin' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/AdminDashboardScreen.tsx(65,75): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/AdminDashboardScreen.tsx(96,116): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/AdminDashboardScreen.tsx(98,117): error TS2339: Property 'admin' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/AdminDashboardScreen.tsx(116,125): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/AdminDashboardScreen.tsx(138,29): error TS2339: Property 'admin' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/AdminDashboardScreen.tsx(138,91): error TS2339: Property 'admin' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/AdminDashboardScreen.tsx(140,63): error TS2339: Property 'admin' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/HospitalApprovalScreen.tsx(27,21): error TS2551: Property 'getHospitalById' does not exist on type '{ getApprovedHospitals(): Promise<Hospital[]>; getAllHospitals(): Promise<Hospital[]>; getHospitalByUserId(userId: string): Promise<Hospital | null>; ... 7 more ...; getHospitalAppointments(hospitalId: string, date?: string | undefined): Promise<...>; }'. Did you mean 'getHospitalByUserId'?
+src/screens/admin/HospitalApprovalScreen.tsx(28,13): error TS7006: Parameter 'res' implicitly has an 'any' type.
+src/screens/admin/HospitalApprovalScreen.tsx(43,71): error TS2345: Argument of type 'string' is not assignable to parameter of type 'boolean'.
+src/screens/admin/HospitalApprovalScreen.tsx(45,19): error TS2339: Property 'error' does not exist on type 'void'.
+src/screens/admin/HospitalApprovalScreen.tsx(62,65): error TS2345: Argument of type 'string' is not assignable to parameter of type 'boolean'.
+src/screens/admin/HospitalApprovalScreen.tsx(64,13): error TS2339: Property 'error' does not exist on type 'void'.
+src/screens/admin/HospitalApprovalScreen.tsx(83,55): error TS2339: Property 'admin' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/HospitalApprovalScreen.tsx(95,60): error TS2339: Property 'admin' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/HospitalApprovalScreen.tsx(101,63): error TS2339: Property 'admin' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/HospitalApprovalScreen.tsx(201,79): error TS2339: Property 'admin' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/HospitalManagementScreen.tsx(25,36): error TS2339: Property 'getAllHospitalsForAdmin' does not exist on type '{ getAllUsers(role?: string | undefined): Promise<UserProfile[]>; updateUserStatus(userId: string, suspended: boolean): Promise<void>; getSystemStats(): Promise<...>; getPendingHospitals(): Promise<...>; approveHospital(hospitalId: string, approved: boolean): Promise<...>; getVaccinationCoverage(): Promise<...>; }'.
+src/screens/admin/HospitalManagementScreen.tsx(28,23): error TS2339: Property 'data' does not exist on type 'any[]'.
+src/screens/admin/NotificationControlScreen.tsx(53,17): error TS2554: Expected 2-3 arguments, but got 4.
+src/screens/admin/NotificationControlScreen.tsx(55,32): error TS2339: Property 'count' does not exist on type 'void'.
+src/screens/admin/NotificationControlScreen.tsx(58,69): error TS2339: Property 'count' does not exist on type 'void'.
+src/screens/admin/NotificationControlScreen.tsx(142,70): error TS2339: Property 'admin' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/NotificationControlScreen.tsx(183,41): error TS2339: Property 'admin' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/NotificationControlScreen.tsx(183,72): error TS2339: Property 'admin' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/NotificationControlScreen.tsx(185,36): error TS2339: Property 'admin' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/NotificationControlScreen.tsx(192,42): error TS2339: Property 'admin' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/NotificationControlScreen.tsx(192,73): error TS2339: Property 'admin' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/NotificationControlScreen.tsx(194,38): error TS2339: Property 'admin' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/SystemAnalyticsScreen.tsx(35,21): error TS2339: Property 'data' does not exist on type '{ status: any; administered_date: any; }[]'.
+src/screens/admin/SystemAnalyticsScreen.tsx(143,83): error TS2339: Property 'parent' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/SystemAnalyticsScreen.tsx(144,99): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/UserDetailScreen.tsx(15,38): error TS2339: Property 'parent' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/UserDetailScreen.tsx(15,63): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/UserDetailScreen.tsx(15,87): error TS2339: Property 'admin' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/UserDetailScreen.tsx(26,25): error TS2339: Property 'data' does not exist on type 'UserProfile[]'.
+src/screens/admin/UserDetailScreen.tsx(56,65): error TS2322: Type '{ name: string; size: number; style: { borderWidth: number; borderColor: string; }; }' is not assignable to type 'IntrinsicAttributes & AvatarProps'.
+  Property 'style' does not exist on type 'IntrinsicAttributes & AvatarProps'.
+src/screens/admin/UserManagementScreen.tsx(17,38): error TS2339: Property 'parent' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/UserManagementScreen.tsx(17,63): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/UserManagementScreen.tsx(17,87): error TS2339: Property 'admin' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/admin/UserManagementScreen.tsx(28,20): error TS2339: Property 'data' does not exist on type 'UserProfile[]'.
+src/screens/admin/UserManagementScreen.tsx(57,154): error TS2339: Property 'admin' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/AddVaccinationEntryScreen.tsx(37,61): error TS2339: Property 'error' does not exist on type 'any[]'.
+src/screens/hospital/AddVaccinationEntryScreen.tsx(37,84): error TS2339: Property 'data' does not exist on type 'any[]'.
+src/screens/hospital/AddVaccinationEntryScreen.tsx(49,11): error TS2554: Expected 2 arguments, but got 5.
+src/screens/hospital/AddVaccinationEntryScreen.tsx(94,71): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/AppointmentDetailScreen.tsx(27,11): error TS18047: 'hRes' is possibly 'null'.
+src/screens/hospital/AppointmentDetailScreen.tsx(27,16): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/AppointmentDetailScreen.tsx(28,67): error TS18047: 'hRes' is possibly 'null'.
+src/screens/hospital/AppointmentDetailScreen.tsx(28,72): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/AppointmentDetailScreen.tsx(29,28): error TS2339: Property 'data' does not exist on type 'any[]'.
+src/screens/hospital/AppointmentDetailScreen.tsx(29,39): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/screens/hospital/AppointmentDetailScreen.tsx(45,23): error TS2367: This comparison appears to be unintentional because the types '"completed" | "scheduled" | "cancelled" | "no_show"' and '"confirmed"' have no overlap.
+src/screens/hospital/AppointmentDetailScreen.tsx(50,88): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/AppointmentDetailScreen.tsx(60,60): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/AppointmentDetailScreen.tsx(65,91): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/AppointmentDetailScreen.tsx(67,65): error TS2339: Property 'appointment_date' does not exist on type 'AppointmentSlot'.
+src/screens/hospital/AppointmentDetailScreen.tsx(79,87): error TS2339: Property 'appointment_date' does not exist on type 'AppointmentSlot'.
+src/screens/hospital/AppointmentDetailScreen.tsx(80,77): error TS2339: Property 'time_slot' does not exist on type 'AppointmentSlot'.
+src/screens/hospital/AppointmentDetailScreen.tsx(82,57): error TS2322: Type 'string | null' is not assignable to type 'string | undefined'.
+  Type 'null' is not assignable to type 'string | undefined'.
+src/screens/hospital/AppointmentDetailScreen.tsx(85,10): error TS2367: This comparison appears to be unintentional because the types '"completed" | "scheduled" | "cancelled" | "no_show"' and '"pending"' have no overlap.
+src/screens/hospital/AppointmentDetailScreen.tsx(96,10): error TS2367: This comparison appears to be unintentional because the types '"completed" | "scheduled" | "cancelled" | "no_show"' and '"confirmed"' have no overlap.
+src/screens/hospital/AppointmentDetailScreen.tsx(122,82): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/AppointmentsScreen.tsx(29,11): error TS18047: 'hRes' is possibly 'null'.
+src/screens/hospital/AppointmentsScreen.tsx(29,16): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/AppointmentsScreen.tsx(30,67): error TS18047: 'hRes' is possibly 'null'.
+src/screens/hospital/AppointmentsScreen.tsx(30,72): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/AppointmentsScreen.tsx(31,29): error TS2339: Property 'data' does not exist on type 'any[]'.
+src/screens/hospital/AppointmentsScreen.tsx(40,38): error TS2339: Property 'appointment_date' does not exist on type 'AppointmentSlot'.
+src/screens/hospital/AppointmentsScreen.tsx(41,41): error TS2339: Property 'appointment_date' does not exist on type 'AppointmentSlot'.
+src/screens/hospital/AppointmentsScreen.tsx(42,14): error TS2339: Property 'appointment_date' does not exist on type 'AppointmentSlot'.
+src/screens/hospital/AppointmentsScreen.tsx(43,23): error TS2339: Property 'appointment_date' does not exist on type 'AppointmentSlot'.
+src/screens/hospital/AppointmentsScreen.tsx(43,56): error TS2339: Property 'appointment_date' does not exist on type 'AppointmentSlot'.
+src/screens/hospital/AppointmentsScreen.tsx(86,90): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/AppointmentsScreen.tsx(88,29): error TS2339: Property 'appointment_date' does not exist on type 'AppointmentSlot'.
+src/screens/hospital/AppointmentsScreen.tsx(91,29): error TS2339: Property 'appointment_date' does not exist on type 'AppointmentSlot'.
+src/screens/hospital/AppointmentsScreen.tsx(99,50): error TS2339: Property 'time_slot' does not exist on type 'AppointmentSlot'.
+src/screens/hospital/AppointmentsScreen.tsx(100,68): error TS2367: This comparison appears to be unintentional because the types '"completed" | "scheduled" | "cancelled" | "no_show"' and '"confirmed"' have no overlap.
+src/screens/hospital/AppointmentsScreen.tsx(120,41): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/AppointmentsScreen.tsx(127,40): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/AppointmentsScreen.tsx(127,70): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/ChildRecordDetailScreen.tsx(32,11): error TS18047: 'hRes' is possibly 'null'.
+src/screens/hospital/ChildRecordDetailScreen.tsx(32,16): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/ChildRecordDetailScreen.tsx(33,74): error TS18047: 'hRes' is possibly 'null'.
+src/screens/hospital/ChildRecordDetailScreen.tsx(33,79): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/ChildRecordDetailScreen.tsx(34,28): error TS2339: Property 'data' does not exist on type 'any[]'.
+src/screens/hospital/ChildRecordDetailScreen.tsx(34,39): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/screens/hospital/ChildRecordDetailScreen.tsx(52,15): error TS2554: Expected 2 arguments, but got 3.
+src/screens/hospital/ChildRecordDetailScreen.tsx(70,49): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/ChildRecordDetailScreen.tsx(106,26): error TS2551: Property 'disease_prevented' does not exist on type 'Vaccine'. Did you mean 'diseases_prevented'?
+src/screens/hospital/ChildRecordDetailScreen.tsx(109,59): error TS2551: Property 'disease_prevented' does not exist on type 'Vaccine'. Did you mean 'diseases_prevented'?
+src/screens/hospital/ChildRecordDetailScreen.tsx(155,49): error TS2339: Property 'transparent' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/ChildRecordsScreen.tsx(31,9): error TS18047: 'hRes' is possibly 'null'.
+src/screens/hospital/ChildRecordsScreen.tsx(31,14): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/ChildRecordsScreen.tsx(32,72): error TS18047: 'hRes' is possibly 'null'.
+src/screens/hospital/ChildRecordsScreen.tsx(32,77): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/ChildRecordsScreen.tsx(33,23): error TS2339: Property 'data' does not exist on type 'any[]'.
+src/screens/hospital/ChildRecordsScreen.tsx(133,78): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/ChildRecordsScreen.tsx(147,46): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/ChildRecordsScreen.tsx(147,76): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/GenerateCertificateScreen.tsx(31,11): error TS18047: 'hRes' is possibly 'null'.
+src/screens/hospital/GenerateCertificateScreen.tsx(31,16): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/GenerateCertificateScreen.tsx(32,21): error TS18047: 'hRes' is possibly 'null'.
+src/screens/hospital/GenerateCertificateScreen.tsx(32,26): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/GenerateCertificateScreen.tsx(33,73): error TS18047: 'hRes' is possibly 'null'.
+src/screens/hospital/GenerateCertificateScreen.tsx(33,78): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/GenerateCertificateScreen.tsx(34,23): error TS2339: Property 'data' does not exist on type 'any[]'.
+src/screens/hospital/GenerateCertificateScreen.tsx(34,34): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/screens/hospital/GenerateCertificateScreen.tsx(52,33): error TS2551: Property 'disease_prevented' does not exist on type 'Vaccine'. Did you mean 'diseases_prevented'?
+src/screens/hospital/GenerateCertificateScreen.tsx(69,34): error TS2339: Property 'cacheDirectory' does not exist on type 'typeof import("C:/Users/MY LENOVO LOQ/Documents/Projects/vaccination/node_modules/expo-file-system/build/index")'.
+src/screens/hospital/GenerateCertificateScreen.tsx(70,82): error TS2339: Property 'EncodingType' does not exist on type 'typeof import("C:/Users/MY LENOVO LOQ/Documents/Projects/vaccination/node_modules/expo-file-system/build/index")'.
+src/screens/hospital/GenerateCertificateScreen.tsx(96,73): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/GenerateCertificateScreen.tsx(110,68): error TS2551: Property 'disease_prevented' does not exist on type 'Vaccine'. Did you mean 'diseases_prevented'?
+src/screens/hospital/GenerateCertificateScreen.tsx(156,41): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/GenerateCertificateScreen.tsx(156,129): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/GenerateCertificateScreen.tsx(158,83): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/HospitalDashboardScreen.tsx(32,11): error TS18047: 'hRes' is possibly 'null'.
+src/screens/hospital/HospitalDashboardScreen.tsx(32,16): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/HospitalDashboardScreen.tsx(33,21): error TS18047: 'hRes' is possibly 'null'.
+src/screens/hospital/HospitalDashboardScreen.tsx(33,26): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/HospitalDashboardScreen.tsx(34,74): error TS18047: 'hRes' is possibly 'null'.
+src/screens/hospital/HospitalDashboardScreen.tsx(34,79): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/HospitalDashboardScreen.tsx(35,18): error TS2339: Property 'data' does not exist on type 'any[]'.
+src/screens/hospital/HospitalDashboardScreen.tsx(36,32): error TS2339: Property 'data' does not exist on type 'any[]'.
+src/screens/hospital/HospitalDashboardScreen.tsx(41,35): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/screens/hospital/HospitalDashboardScreen.tsx(42,34): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/screens/hospital/HospitalDashboardScreen.tsx(43,35): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/screens/hospital/HospitalDashboardScreen.tsx(44,37): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/screens/hospital/HospitalDashboardScreen.tsx(109,110): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/HospitalProfileScreen.tsx(34,13): error TS18047: 'res' is possibly 'null'.
+src/screens/hospital/HospitalProfileScreen.tsx(34,17): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/HospitalProfileScreen.tsx(35,23): error TS18047: 'res' is possibly 'null'.
+src/screens/hospital/HospitalProfileScreen.tsx(35,27): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/HospitalProfileScreen.tsx(37,19): error TS18047: 'res' is possibly 'null'.
+src/screens/hospital/HospitalProfileScreen.tsx(37,23): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/HospitalProfileScreen.tsx(38,20): error TS18047: 'res' is possibly 'null'.
+src/screens/hospital/HospitalProfileScreen.tsx(38,24): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/HospitalProfileScreen.tsx(39,22): error TS18047: 'res' is possibly 'null'.
+src/screens/hospital/HospitalProfileScreen.tsx(39,26): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/HospitalProfileScreen.tsx(40,19): error TS18047: 'res' is possibly 'null'.
+src/screens/hospital/HospitalProfileScreen.tsx(40,23): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/HospitalProfileScreen.tsx(41,20): error TS18047: 'res' is possibly 'null'.
+src/screens/hospital/HospitalProfileScreen.tsx(41,24): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/HospitalProfileScreen.tsx(42,22): error TS18047: 'res' is possibly 'null'.
+src/screens/hospital/HospitalProfileScreen.tsx(42,26): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/HospitalProfileScreen.tsx(43,26): error TS18047: 'res' is possibly 'null'.
+src/screens/hospital/HospitalProfileScreen.tsx(43,30): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/HospitalProfileScreen.tsx(44,22): error TS18047: 'res' is possibly 'null'.
+src/screens/hospital/HospitalProfileScreen.tsx(44,26): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/HospitalProfileScreen.tsx(45,20): error TS18047: 'res' is possibly 'null'.
+src/screens/hospital/HospitalProfileScreen.tsx(45,24): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/HospitalProfileScreen.tsx(46,22): error TS18047: 'res' is possibly 'null'.
+src/screens/hospital/HospitalProfileScreen.tsx(46,26): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/HospitalProfileScreen.tsx(78,97): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/HospitalProfileScreen.tsx(146,113): error TS2339: Property 'pincode' does not exist on type 'Hospital'.
+src/screens/hospital/HospitalProfileScreen.tsx(150,79): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/HospitalProfileScreen.tsx(167,11): error TS2322: Type '{ title: string; onPress: () => void; variant: "outline"; style: { borderColor: string; }; textStyle: { color: string; }; }' is not assignable to type 'IntrinsicAttributes & AppButtonProps'.
+  Property 'textStyle' does not exist on type 'IntrinsicAttributes & AppButtonProps'.
+src/screens/hospital/HospitalProfileScreen.tsx(190,40): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/HospitalProfileScreen.tsx(191,68): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/HospitalReportsScreen.tsx(27,11): error TS18047: 'hRes' is possibly 'null'.
+src/screens/hospital/HospitalReportsScreen.tsx(27,16): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/HospitalReportsScreen.tsx(28,73): error TS18047: 'hRes' is possibly 'null'.
+src/screens/hospital/HospitalReportsScreen.tsx(28,78): error TS2339: Property 'data' does not exist on type 'Hospital'.
+src/screens/hospital/HospitalReportsScreen.tsx(29,24): error TS2339: Property 'data' does not exist on type 'any[]'.
+src/screens/hospital/HospitalReportsScreen.tsx(87,73): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/HospitalReportsScreen.tsx(169,87): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/HospitalReportsScreen.tsx(173,82): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/hospital/HospitalReportsScreen.tsx(174,82): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/parent/AddVaccinationRecordScreen.tsx(43,16): error TS2339: Property 'error' does not exist on type 'Hospital[]'.
+src/screens/parent/AddVaccinationRecordScreen.tsx(43,40): error TS2339: Property 'data' does not exist on type 'Hospital[]'.
+src/screens/parent/AddVaccinationRecordScreen.tsx(61,9): error TS2554: Expected 2 arguments, but got 7.
+src/screens/parent/AddVaccinationRecordScreen.tsx(68,98): error TS2339: Property 'EncodingType' does not exist on type 'typeof import("C:/Users/MY LENOVO LOQ/Documents/Projects/vaccination/node_modules/expo-file-system/build/index")'.
+src/screens/parent/AddVaccinationRecordScreen.tsx(71,79): error TS2554: Expected 2 arguments, but got 3.
+src/screens/parent/AwarenessArticleScreen.tsx(28,67): error TS2339: Property 'color' does not exist on type '{ id: string; title: string; subtitle: string; content: string; category: string; icon: string; readTime: string; }'.
+src/screens/parent/AwarenessArticleScreen.tsx(35,47): error TS2339: Property 'emoji' does not exist on type '{ id: string; title: string; subtitle: string; content: string; category: string; icon: string; readTime: string; }'.
+src/screens/parent/AwarenessArticleScreen.tsx(49,53): error TS2339: Property 'summary' does not exist on type '{ id: string; title: string; subtitle: string; content: string; category: string; icon: string; readTime: string; }'.
+src/screens/parent/AwarenessArticleScreen.tsx(58,31): error TS2339: Property 'map' does not exist on type 'never'.
+src/screens/parent/AwarenessArticleScreen.tsx(69,18): error TS2339: Property 'keyFacts' does not exist on type '{ id: string; title: string; subtitle: string; content: string; category: string; icon: string; readTime: string; }'.
+src/screens/parent/AwarenessArticleScreen.tsx(70,70): error TS2339: Property 'color' does not exist on type '{ id: string; title: string; subtitle: string; content: string; category: string; icon: string; readTime: string; }'.
+src/screens/parent/AwarenessArticleScreen.tsx(72,22): error TS2339: Property 'keyFacts' does not exist on type '{ id: string; title: string; subtitle: string; content: string; category: string; icon: string; readTime: string; }'.
+src/screens/parent/AwarenessArticleScreen.tsx(74,74): error TS2339: Property 'color' does not exist on type '{ id: string; title: string; subtitle: string; content: string; category: string; icon: string; readTime: string; }'.
+src/screens/parent/AwarenessArticleScreen.tsx(82,18): error TS2339: Property 'source' does not exist on type '{ id: string; title: string; subtitle: string; content: string; category: string; icon: string; readTime: string; }'.
+src/screens/parent/AwarenessArticleScreen.tsx(83,56): error TS2339: Property 'source' does not exist on type '{ id: string; title: string; subtitle: string; content: string; category: string; icon: string; readTime: string; }'.
+src/screens/parent/AwarenessScreen.tsx(24,9): error TS2339: Property 'summary' does not exist on type '{ id: string; title: string; subtitle: string; content: string; category: string; icon: string; readTime: string; }'.
+src/screens/parent/AwarenessScreen.tsx(86,69): error TS2339: Property 'color' does not exist on type '{ id: string; title: string; subtitle: string; content: string; category: string; icon: string; readTime: string; }'.
+src/screens/parent/AwarenessScreen.tsx(87,49): error TS2339: Property 'emoji' does not exist on type '{ id: string; title: string; subtitle: string; content: string; category: string; icon: string; readTime: string; }'.
+src/screens/parent/AwarenessScreen.tsx(91,69): error TS2339: Property 'color' does not exist on type '{ id: string; title: string; subtitle: string; content: string; category: string; icon: string; readTime: string; }'.
+src/screens/parent/AwarenessScreen.tsx(92,65): error TS2339: Property 'color' does not exist on type '{ id: string; title: string; subtitle: string; content: string; category: string; icon: string; readTime: string; }'.
+src/screens/parent/AwarenessScreen.tsx(97,72): error TS2339: Property 'summary' does not exist on type '{ id: string; title: string; subtitle: string; content: string; category: string; icon: string; readTime: string; }'.
+src/screens/parent/EditChildScreen.tsx(45,29): error TS2339: Property 'date_of_birth' does not exist on type 'Child'.
+src/screens/parent/EditChildScreen.tsx(64,9): error TS2353: Object literal may only specify known properties, and 'date_of_birth' does not exist in type 'Partial<Child>'.
+src/screens/parent/HospitalDetailScreen.tsx(28,25): error TS2339: Property 'data' does not exist on type 'Hospital[]'.
+src/screens/parent/HospitalDetailScreen.tsx(28,36): error TS7006: Parameter 'h' implicitly has an 'any' type.
+src/screens/parent/HospitalDetailScreen.tsx(123,139): error TS2339: Property 'pincode' does not exist on type 'Hospital'.
+src/screens/parent/NearbyHospitalsScreen.tsx(50,14): error TS2339: Property 'error' does not exist on type 'Hospital[]'.
+src/screens/parent/NearbyHospitalsScreen.tsx(50,38): error TS2339: Property 'data' does not exist on type 'Hospital[]'.
+src/screens/parent/NearbyHospitalsScreen.tsx(56,14): error TS2339: Property 'error' does not exist on type 'Hospital[]'.
+src/screens/parent/NearbyHospitalsScreen.tsx(56,38): error TS2339: Property 'data' does not exist on type 'Hospital[]'.
+src/screens/parent/NotificationsScreen.tsx(38,44): error TS2554: Expected 1 arguments, but got 2.
+src/screens/parent/NotificationsScreen.tsx(53,45): error TS2339: Property 'body' does not exist on type 'Notification'.
+src/screens/parent/NotificationsScreen.tsx(54,64): error TS2339: Property 'created_at' does not exist on type 'Notification'.
+src/screens/parent/ProfileScreen.tsx(17,37): error TS2339: Property 'parent' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/parent/ProfileScreen.tsx(17,62): error TS2339: Property 'hospital' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/parent/ProfileScreen.tsx(17,86): error TS2339: Property 'admin' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+src/screens/parent/ProfileScreen.tsx(67,13): error TS2322: Type 'string | undefined' is not assignable to type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+src/screens/parent/ProfileScreen.tsx(167,11): error TS2322: Type '{ title: string; onPress: () => void; variant: "outline"; style: { borderColor: string; marginBottom: number; }; textStyle: { color: string; }; }' is not assignable to type 'IntrinsicAttributes & AppButtonProps'.
+  Property 'textStyle' does not exist on type 'IntrinsicAttributes & AppButtonProps'.
+src/screens/parent/VaccinationDetailScreen.tsx(213,49): error TS2339: Property 'transparent' does not exist on type '{ primary: string; primaryDark: string; primaryLight: string; secondary: string; secondaryDark: string; secondaryLight: string; accent: string; accentLight: string; success: string; successLight: string; ... 29 more ...; shadowColor: string; }'.
+supabase/functions/scheduled-reminders/index.ts(4,23): error TS2307: Cannot find module 'https://deno.land/std@0.168.0/http/server.ts' or its corresponding type declarations.
+supabase/functions/scheduled-reminders/index.ts(5,30): error TS2307: Cannot find module 'https://esm.sh/@supabase/supabase-js@2' or its corresponding type declarations.
+supabase/functions/scheduled-reminders/index.ts(16,5): error TS2304: Cannot find name 'Deno'.
+supabase/functions/scheduled-reminders/index.ts(17,5): error TS2304: Cannot find name 'Deno'.
+supabase/functions/send-notification/index.ts(3,23): error TS2307: Cannot find module 'https://deno.land/std@0.168.0/http/server.ts' or its corresponding type declarations.
+supabase/functions/send-notification/index.ts(4,30): error TS2307: Cannot find module 'https://esm.sh/@supabase/supabase-js@2' or its corresponding type declarations.
+supabase/functions/send-notification/index.ts(24,7): error TS2304: Cannot find name 'Deno'.
+supabase/functions/send-notification/index.ts(25,7): error TS2304: Cannot find name 'Deno'.
+supabase/functions/send-sms/index.ts(3,23): error TS2307: Cannot find module 'https://deno.land/std@0.168.0/http/server.ts' or its corresponding type declarations.
+supabase/functions/send-sms/index.ts(21,24): error TS2304: Cannot find name 'Deno'.
+supabase/functions/send-sms/index.ts(22,24): error TS2304: Cannot find name 'Deno'.
+supabase/functions/send-sms/index.ts(23,24): error TS2304: Cannot find name 'Deno'.

@@ -1,0 +1,10 @@
+{
+  "deno.path": "C:\\Users\\MY LENOVO LOQ\\.deno\\bin\\deno.exe",
+  "deno.enablePaths": ["supabase/functions"],
+  "deno.importMap": "./supabase/functions/import_map.json",
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true
+}
