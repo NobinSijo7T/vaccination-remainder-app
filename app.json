@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "vaccination",
+    "name": "VaxAlert",
     "slug": "vaccination",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -44,11 +44,6 @@
     "web": {
       "favicon": "./assets/favicon.png"
     },
-    "extra": {
-      "eas": {
-        "projectId": "ed905f40-67e9-47b6-8ca9-cabe6f498a93"
-      }
-    },
     "plugins": [
       "expo-font",
       [
@@ -74,6 +69,11 @@
       ],
       "@react-native-community/datetimepicker"
     ],
-    "owner": "nobin_360t"
+    "owner": "nobin_77t",
+    "extra": {
+      "eas": {
+        "projectId": "593aaf2e-a7a9-4a8b-877e-4b01ac4ce99b"
+      }
+    }
   }
 }

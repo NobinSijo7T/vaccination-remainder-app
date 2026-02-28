@@ -12,6 +12,8 @@ if (!supabaseUrl || !supabaseAnonKey) {
   console.warn(
     '⚠️  Supabase URL or Anon Key is missing. Copy .env.example to .env and add your credentials.'
   );
+  console.warn('Current Supabase URL:', supabaseUrl ? 'present' : 'MISSING');
+  console.warn('Current Anon Key:', supabaseAnonKey ? 'present' : 'MISSING');
 }
 
 export const supabase = createClient(supabaseUrl, supabaseAnonKey, {
@@ -20,6 +22,11 @@ export const supabase = createClient(supabaseUrl, supabaseAnonKey, {
     autoRefreshToken: true,
     persistSession: true,
     detectSessionInUrl: false,
+  },
+  global: {
+    headers: {
+      'X-Client-Info': 'vaccination-remainder-app',
+    },
   },
 });
 
